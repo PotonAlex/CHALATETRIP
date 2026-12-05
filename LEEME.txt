@@ -1,0 +1,3 @@
+CHALATEANDO TRIP — Publicación en GitHub Pages
+
+Sube todos los archivos y carpetas de este ZIP directamente a la raíz del repositorio, sin cambiar su estructura. En Settings > Pages selecciona Deploy from a branch, main y / (root). Conserva assets/distritos/, distritos/ y media/. Las rutas de imágenes se resuelven desde la ubicación del sitio. Si ya publicaste una versión anterior, reemplaza data.js y v6.js y comprueba que todas las imágenes estén subidas.
